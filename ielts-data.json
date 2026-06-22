@@ -1,0 +1,131 @@
+{
+  "sessions": [
+    {
+      "id": "d324a183-2f3a-459d-a356-7f089c51cc74",
+      "t1_prompt": "The image above shows visual data (chart / graph / table / diagram). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "t2_prompt": "Some children take part in sports seriously. Some children take sports for fun.\n\nIs it a positive or negative development?",
+      "t1_essay": "",
+      "t2_essay": "",
+      "t1_words": 0,
+      "t2_words": 0,
+      "minutes": 60,
+      "timed_out": 0,
+      "overall_band": null,
+      "t1_band": null,
+      "t2_band": null,
+      "result_json": null,
+      "status": "in_progress",
+      "created_at": "2026-06-22T07:04:25.463Z",
+      "completed_at": null,
+      "userId": "mock_fozilshox"
+    },
+    {
+      "id": "741d6b5f-4a7c-4222-bf6c-8e90c3743133",
+      "t1_prompt": "The bar chart below illustrates the amount of time spent by teenagers on different leisure activities per week in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "t2_prompt": "Some people believe that international tourism creates more harm than good for local communities. To what extent do you agree or disagree?",
+      "t1_essay": "",
+      "t2_essay": "",
+      "t1_words": 0,
+      "t2_words": 0,
+      "minutes": 60,
+      "timed_out": 0,
+      "overall_band": null,
+      "t1_band": null,
+      "t2_band": null,
+      "result_json": null,
+      "status": "abandoned",
+      "created_at": "2026-06-22T07:37:07.296Z",
+      "completed_at": null,
+      "userId": "mock_fozilshox"
+    },
+    {
+      "id": "7965b01e-328f-4814-b244-a411751b35e1",
+      "userId": "mock_lcm5ggltx",
+      "t1_prompt": "The image above shows visual data (chart / graph / table / diagram). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "t2_prompt": "Some people believe money brings happiness. Others think health is important \n\nDiscuss both views and give your opinion.",
+      "t1_essay": "",
+      "t2_essay": "",
+      "t1_words": 0,
+      "t2_words": 0,
+      "minutes": 60,
+      "timed_out": 0,
+      "overall_band": null,
+      "t1_band": null,
+      "t2_band": null,
+      "result_json": null,
+      "status": "in_progress",
+      "created_at": "2026-06-22T14:10:36.575Z",
+      "completed_at": null
+    },
+    {
+      "id": "f31574ce-1805-4526-99eb-27b5e003320a",
+      "userId": "mock_nbma5joc6",
+      "t1_prompt": "The image above shows visual data (chart / graph / table / diagram). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "t2_prompt": "Some people believe money brings happiness. Others think health is important \n\nDiscuss both views and give your opinion.",
+      "t1_essay": "The maps illustrate how Shipsmouth changed over the 15 years (1995:2010). Overall, the city experienced extensive alterations, becoming less green and more built-up.\n\nIn 1995, a road was positioned in the middle. Trees were located in the south-east and north-west side. Flats could be found above the trees in the east side. A station could be seen below the road. A sea was located in the south-west side. A factory was positioned above the sea. A church could be seen in the north-east of the flats. \n\nAfter a few years, the area has become more developed. Even though the sea has stayed intact, its surroundings have changed completely. The trees were cleared to make way for new apartment blocks and an airport. The road has been turned into a footpath for pedestrian only. The station has been doubled, with another one being built above the city centre. The factory was demolished and developed into a shopping centre. The church was converted into pub. The flats were demolished and developed into skyscrapers.",
+      "t2_essay": "People have different opinions about whether money brings happiness or health is important. While some think that money is much preferable, I feel that health is important.\n\nThere are several reasons why money brings happiness. Firstly, it is creating more comfortable, because you can buy whatever you want. Secondly, it is useful for your future, because you need money to study. Finally, it helps you achieve your dream, because if you have a lot of money, you can travel wherever you want. For example, my friend has a lot of money. He travels to many countries. \n\nOn the other hand, I am of the opinion health is important. The first reason is that health is more important than money. For example, a rich person cannot enjoy life if they are ill. In addition, it brings happiness, because a healthy person feels energetic and positive. Besides that, good health helps people achieve their goals, because a healthy student can focus better and become successful. To illustrate, a healthy person can work, study, and enjoy life.\n\nIn conclusion, although some think money is important our life, I assume that health is more important than money.",
+      "t1_words": 171,
+      "t2_words": 193,
+      "minutes": 60,
+      "timed_out": 0,
+      "overall_band": 6.5,
+      "t1_band": 6,
+      "t2_band": 7,
+      "result_json": "{\"overall_band\":6.5,\"task1\":{\"band\":6,\"criteria\":[{\"name\":\"Task Achievement\",\"band\":6,\"comment\":\"Grafikdagi yoki rasmdagi ma'lumotlar asosan yoritilgan, ammo ba'zi muhim nuqtalar e'tibordan chetda qolgan.\"},{\"name\":\"Coherence and Cohesion\",\"band\":6,\"comment\":\"Matn qismlarga yaxshi ajratilgan, lekin bog'lovchilar (therefore, however kabi) ba'zida sun'iydek tuyuladi yoki takrorlangan.\"},{\"name\":\"Lexical Resource\",\"band\":6.5,\"comment\":\"So'z boyligingiz qoniqarli, lekin yanada aniqroq akademik atamalardan foydalansangiz yaxshi bo'lardi.\"},{\"name\":\"Grammatical Range and Accuracy\",\"band\":6,\"comment\":\"Sizda asosan oddiy gaplar to'g'ri yozilgan, ammo murakkabroq qoidalarda kichik xatolar mavjud.\"}],\"strengths\":\"Asosiy fikrni tushuntirish va ma'lumotlarni ketma-ketlikda yozish yaxshi chiqqan.\",\"improvements\":\"Murakkabroq gap tuzilishini (masalan, Relative Clauses yoki Conditionals) ko'proq mashq qiling.\",\"errors\":[{\"original\":\"The graph are showing...\",\"correction\":\"The graph shows...\",\"explanation\":\"'Graph' birlikdagi ot bo'lganligi sababli fe'lga '-s' qo'shilishi kerak.\"},{\"original\":\"...in the 1999.\",\"correction\":\"...in 1999.\",\"explanation\":\"Yillar oldidan 'the' artikli ishlatilmaydi.\"}]},\"task2\":{\"band\":7,\"criteria\":[{\"name\":\"Task Response\",\"band\":7,\"comment\":\"Savolga to'liq javob berilgan va ikkala tomon ham qamrab olingan. Argumentlar mantiqiy.\"},{\"name\":\"Coherence and Cohesion\",\"band\":7,\"comment\":\"Abzatslar mantiqiy bog'langan va o'qish uchun juda qulay tuzilishga ega.\"},{\"name\":\"Lexical Resource\",\"band\":7,\"comment\":\"So'z boyligi ancha yaxshi. Synonyms (sinonimlar) to'g'ri va o'rinli qo'llanilgan.\"},{\"name\":\"Grammatical Range and Accuracy\",\"band\":6.5,\"comment\":\"Grammatika umuman olganda xatosiz, lekin gaplarni yanada murakkablashtirish mumkin edi.\"}],\"strengths\":\"Mavzuni tushunish va argumentlarni mantiqiy isbotlash qobiliyatingiz juda kuchli.\",\"improvements\":\"Xulosa (Conclusion) qismini biroz kengroq yozib, yuqoridagi fikrlarni yanada yaxshiroq umumlashtiring.\",\"errors\":[{\"original\":\"People thinks that...\",\"correction\":\"People think that...\",\"explanation\":\"'People' ko'plikdagi ot hisoblanadi, shuning uchun fe'l oddiy holatda qoladi.\"},{\"original\":\"This is a big problem.\",\"correction\":\"This presents a significant issue.\",\"explanation\":\"IELTS Academic yozishmasida 'big' yoki 'bad' kabi oddiy so'zlar o'rniga rasmiy (formal) so'zlar ishlatganingiz ma'qul.\"}]}}",
+      "status": "completed",
+      "created_at": "2026-06-22T14:30:42.657Z",
+      "completed_at": "2026-06-22T14:33:10.668Z"
+    }
+  ],
+  "time_extensions": [],
+  "users": [
+    {
+      "id": "mock_fozilshox",
+      "email": "fozilshox.dev@example.com",
+      "first_name": "Fozilshox",
+      "last_name": "Alimov",
+      "picture": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=80&h=80&q=80",
+      "created_at": "2026-06-22T08:01:22.888Z"
+    },
+    {
+      "id": "mock_ye2qud09c",
+      "email": "test.user@example.com",
+      "first_name": "Fozilshoh",
+      "last_name": "Abdusattorov",
+      "picture": "https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y",
+      "created_at": "2026-06-22T14:01:08.853Z"
+    },
+    {
+      "id": "mock_c1va0um2s",
+      "email": "test.user@example.com",
+      "first_name": "Fozilshoh",
+      "last_name": "Abdusattorov",
+      "picture": "https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y",
+      "created_at": "2026-06-22T14:01:25.077Z"
+    },
+    {
+      "id": "mock_lcm5ggltx",
+      "email": "test.user@example.com",
+      "first_name": "Fozilshoh",
+      "last_name": "Abdusattorov",
+      "picture": "https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y",
+      "created_at": "2026-06-22T14:09:08.634Z"
+    },
+    {
+      "id": "mock_pql80gp8p",
+      "email": "test.user@example.com",
+      "first_name": "Fozilshoh",
+      "last_name": "Abdusattorov",
+      "picture": "https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y",
+      "created_at": "2026-06-22T14:17:57.817Z"
+    },
+    {
+      "id": "mock_nbma5joc6",
+      "email": "test.user@example.com",
+      "first_name": "Fozilshoh",
+      "last_name": "Abdusattorov",
+      "picture": "https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y",
+      "created_at": "2026-06-22T14:30:26.048Z"
+    }
+  ]
+}

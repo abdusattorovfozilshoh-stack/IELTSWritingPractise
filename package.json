@@ -1,0 +1,15 @@
+{
+  "name": "ielts-writing-practice",
+  "version": "1.0.0",
+  "description": "Professional IELTS Writing Practice App with session history",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2"
+  }
+}
